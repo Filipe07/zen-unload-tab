@@ -1,0 +1,31 @@
+{
+  "manifest_version": 2,
+  "name": "Zen Unload Tab",
+  "version": "1.0.0",
+  "description": "Força o unload/load da tab atual com Shift+Cmd+S (ou Shift+Ctrl+S no Windows/Linux)",
+  "author": "Filipe Gonçalves",
+  
+  "permissions": [
+    "tabs",
+    "storage"
+  ],
+  
+  "web_accessible_resources": [
+    "unloaded.html"
+  ],
+  
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": false
+  },
+  
+  "commands": {
+    "unload-tab": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "Command+Shift+S"
+      },
+      "description": "Descarrega (unload) ou recarrega (load) a tab atual"
+    }
+  }
+}
